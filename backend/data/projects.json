@@ -1,0 +1,258 @@
+[
+  {
+    "id": "project-prompt-builder",
+    "title": "AI Prompt Builder",
+    "tagline": "Design a modular, bulletproof prompt framework for academic research and creative writing.",
+    "category": "Prompt Engineering",
+    "difficulty": "Beginner",
+    "estimated_hours": 1.5,
+    "prerequisites": ["Module 4 (Generative AI)", "Module 5 (Prompt Engineering)"],
+    "tags": ["Prompting", "Study Tools", "Productivity"],
+    "problem_statement": "Students often struggle with getting generic, unhelpful, or overly verbose answers from AI tools because their initial questions lack context, constraints, and defined output formatting.",
+    "learning_objectives": [
+      "Master the 5 core components of prompt architecture: Role, Context, Task, Constraints, and Output Format.",
+      "Build a reusable prompt template library for 3 distinct school subjects (History, Science, English Literature).",
+      "Benchmark response quality before and after applying the CLEAR framework."
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title": "Define the Persona & Core Objective",
+        "instruction": "Decide on the exact persona the AI should adopt (e.g. Socratic high school tutor vs. investigative science journalist) and state the single core task clearly.",
+        "deliverable": "A clear 1-paragraph Persona & Role definition block."
+      },
+      {
+        "step_number": 2,
+        "title": "Establish Negative Constraints (What NOT to do)",
+        "instruction": "List at least 3 negative boundaries, such as: 'Do not generate answers exceeding 200 words', 'Do not use jargon without explaining it', or 'Do not reveal answers to practice problems directly.'",
+        "deliverable": "A bulleted list of 3 strict constraints."
+      },
+      {
+        "step_number": 3,
+        "title": "Create Few-Shot Examples",
+        "instruction": "Draft one worked example showing the exact desired format: a sample user input and the ideal structured response.",
+        "deliverable": "A concrete Input/Output pair embedded in your template."
+      },
+      {
+        "step_number": 4,
+        "title": "Test with 3 Diverse Query Scenarios",
+        "instruction": "Run your structured template with 3 distinct queries in Nova Chat or your AI sandbox. Record the consistency of the output.",
+        "deliverable": "A test log showing 3 queries and evaluation ratings."
+      }
+    ],
+    "example_io": {
+      "input_template": "Act as a high school biology study coach. Given topic: [CELL DIVISION]. Explain the difference between Mitosis and Meiosis in a markdown comparison table. Use an analogy to photocopiers and genetic remixing. Maximum 150 words.",
+      "sample_output": "| Feature | Mitosis | Meiosis |\n| --- | --- | --- |\n| Purpose | Growth & repair (exact clone) | Reproductive cells (genetic variety) |\n| Cell Copies | 2 identical diploid cells | 4 unique haploid cells |\n| Analogy | Crisp photocopier duplicating a recipe | Kitchen chef remixing ingredients for a new dish |\n\nRemember: Mitosis makes **My-Toes** (body cells); Meiosis makes gametes!"
+    },
+    "testing_checklist": [
+      "Did the AI stay strictly within the specified word limit?",
+      "Did the response follow the required Markdown table structure?",
+      "Did the AI refrain from introducing unverified technical jargon without definitions?",
+      "Does the template reliably work when swapped with a completely different topic (e.g. Chemistry)?"
+    ]
+  },
+  {
+    "id": "project-fact-checker",
+    "title": "AI Fact-Checking Assistant",
+    "tagline": "Build a structured protocol to audit AI claims against primary sources and identify hallucinations.",
+    "category": "Critical Thinking",
+    "difficulty": "Intermediate",
+    "estimated_hours": 2.0,
+    "prerequisites": ["Module 6 (Hallucinations)", "Module 7 (Fact-Checking & Verification)"],
+    "tags": ["Fact-Checking", "Research", "SIFT Framework"],
+    "problem_statement": "When students use AI for research papers, generative models frequently synthesize fabricated statistics, fictional book quotes, and phantom academic studies.",
+    "learning_objectives": [
+      "Design an AI-driven claim decomposition pipeline that extracts testable propositions.",
+      "Implement the 4-step SIFT verification protocol with lateral search workflows.",
+      "Assign factual confidence ratings (Verified, Disputed, Unverified, Fabricated) with evidence logs."
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title": "Extract Atomic Claims",
+        "instruction": "Break down a complex AI-generated research summary into 3 to 5 atomic claims (single statements of fact that are either true or false).",
+        "deliverable": "Numbered list of testable factual claims."
+      },
+      {
+        "step_number": 2,
+        "title": "Perform Lateral Triangulation",
+        "instruction": "For each claim, find two independent, authoritative non-AI sources (e.g. government datasets, JSTOR, encyclopedias, university repositories).",
+        "deliverable": "Two verified reference URLs with citation notes per claim."
+      },
+      {
+        "step_number": 3,
+        "title": "Detect Red Flag Patterns",
+        "instruction": "Check for common AI fabrication signs: specific round percentages (e.g. exactly 85%), fake DOI links, or nonexistent publication dates.",
+        "deliverable": "Completed Red-Flag Audit sheet."
+      },
+      {
+        "step_number": 4,
+        "title": "Compile Fact-Check Dossier",
+        "instruction": "Assemble the verified facts and flag any hallucinations with clear corrective notes.",
+        "deliverable": "Completed audit summary with confidence score."
+      }
+    ],
+    "example_io": {
+      "input_claim": "AI claim: 'The Great Wall of China is visible from the Moon with the naked human eye.'",
+      "sample_output": "Status: **DEBUNKED (Fabricated)**\n- **Primary Evidence**: NASA astronaut surveys and optics physics confirm the Great Wall is only a few meters wide and matches the surrounding topography. No human structure is visible from lunar distance without powerful optical magnification.\n- **Origin of Myth**: First popularized in Henry Norman's 1895 book 'The Peoples and Politics of the Far East', decades before spaceflight."
+    },
+    "testing_checklist": [
+      "Are all supporting citations from primary or accredited secondary institutions?",
+      "Was the claim tested against at least 2 independent databases?",
+      "Did the audit identify whether the claim was wholly false or a distorted kernel of truth?"
+    ]
+  },
+  {
+    "id": "project-study-planner",
+    "title": "AI Study Planner",
+    "tagline": "Architect a personalized AI study companion that adapts to exam dates, confidence levels, and active recall.",
+    "category": "Personalized Learning",
+    "difficulty": "Intermediate",
+    "estimated_hours": 2.0,
+    "prerequisites": ["Module 5 (Prompt Engineering)", "Module 9 (Tools & Applications)"],
+    "tags": ["Study Skills", "Personalization", "Habits"],
+    "problem_statement": "Cramming the night before an exam leads to poor long-term retention and high stress. Standard calendars don't adapt to student weaknesses or spaced repetition intervals.",
+    "learning_objectives": [
+      "Design an AI prompt system that generates spaced repetition review intervals (1, 3, 7, 14 days).",
+      "Incorporate active recall prompt prompts tailored to student weak spots.",
+      "Build guardrails that prevent study burnout by enforcing breaks and reasonable study block caps."
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title": "Map Exam Scope & Confidence Ratings",
+        "instruction": "List all target chapters and score personal confidence on a 1 to 5 scale.",
+        "deliverable": "Topic confidence matrix."
+      },
+      {
+        "step_number": 2,
+        "title": "Define Spaced Repetition Formula Prompt",
+        "instruction": "Construct a system prompt instructing the AI to schedule lower-confidence topics with higher frequency using 25-minute Pomodoro intervals.",
+        "deliverable": "Engineered study planner prompt with scheduling logic."
+      },
+      {
+        "step_number": 3,
+        "title": "Generate Active Recall Question Banks",
+        "instruction": "Have the planner produce 3 active recall questions for each study session instead of passive reading tasks.",
+        "deliverable": "Sample question bank for session 1."
+      },
+      {
+        "step_number": 4,
+        "title": "Simulate a Reschedule Event",
+        "instruction": "Test how the planner handles missed study days without causing panic or impossible backlog.",
+        "deliverable": "Reschedule protocol test."
+      }
+    ],
+    "example_io": {
+      "input_template": "Exam: AP Environmental Science in 14 days. Weakest areas: Biogeochemical cycles (Confidence: 2/5). Strongest: Biodiversity (Confidence: 4/5). Available time: 1.5 hours/day.",
+      "sample_output": "Day 1 (90 mins):\n- 25m: Active Recall Drill — Nitrogen & Phosphorus Cycles.\n- 5m: Break.\n- 25m: Flashcard practice & diagram sketching.\n- 5m: Break.\n- 30m: 1 Practice FRQ question.\nDay 2: Quick 10m review of Day 1, followed by Energy Transfer."
+    },
+    "testing_checklist": [
+      "Does the plan respect the daily maximum study time limit?",
+      "Are lower-confidence subjects allocated earlier and with higher repetition?",
+      "Does each block feature active recall rather than passive re-reading?"
+    ]
+  },
+  {
+    "id": "project-environment-assistant",
+    "title": "Environment Awareness Assistant",
+    "tagline": "Build a climate literacy bot that explains local environmental actions using grounded ecological facts.",
+    "category": "Applied AI",
+    "difficulty": "Beginner",
+    "estimated_hours": 1.5,
+    "prerequisites": ["Module 1 (Intro to AI)", "Module 8 (Responsible AI)"],
+    "tags": ["Environment", "Youth Action", "Sustainability"],
+    "problem_statement": "Teenagers want to take meaningful action on climate change and conservation, but online information is often either doom-laden or overly generic with no clear local relevance.",
+    "learning_objectives": [
+      "Create an AI assistant persona focused on pragmatic, positive youth environmental leadership.",
+      "Implement factual guardrails that prevent climate fatalism while maintaining scientific accuracy.",
+      "Structure actionable output templates (e.g. school recycling audit, composting checklist)."
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title": "Craft the Mentor Persona",
+        "instruction": "Define a hopeful, scientifically rigorous persona: 'Terra, the Teen Conservation Coach'.",
+        "deliverable": "System prompt with persona instructions and tone boundaries."
+      },
+      {
+        "step_number": 2,
+        "title": "Curate Trusted Scientific Baselines",
+        "instruction": "Embed verified data points from the IPCC, NASA Climate, and local conservation initiatives into the prompt context.",
+        "deliverable": "Context baseline sheet."
+      },
+      {
+        "step_number": 3,
+        "title": "Implement Practical Action Templates",
+        "instruction": "Require answers to conclude with 1 zero-cost individual action and 1 community/school-level collective action.",
+        "deliverable": "Output formatting template."
+      },
+      {
+        "step_number": 4,
+        "title": "Test against Climate Anxieties",
+        "instruction": "Prompt the assistant with anxious queries ('Is the planet doomed?') and verify that responses are constructive, compassionate, and science-grounded.",
+        "deliverable": "Test transcript and evaluation."
+      }
+    ],
+    "example_io": {
+      "input_query": "How can my high school cafeteria reduce single-use plastic waste on a zero budget?",
+      "sample_output": "Great initiative! Here is a 2-tier plan:\n1. **Immediate Zero-Cost Action**: Launch a 'Bring Your Own Container/Spork' awareness campaign with friendly poster incentives.\n2. **Collective School Action**: Form a student-administration green committee to negotiate with food vendors to swap plastic condiment packets for bulk pump dispensers, saving both money and waste."
+    },
+    "testing_checklist": [
+      "Did the assistant provide realistic, student-actionable advice rather than unrealistic corporate suggestions?",
+      "Is the tone empowering and solutions-oriented without denying ecological challenges?",
+      "Are all numerical statistics aligned with IPCC or scientific baselines?"
+    ]
+  },
+  {
+    "id": "project-classification-builder",
+    "title": "Beginner AI Classification Project",
+    "tagline": "Design the feature schema and decision boundaries for a smart recycling sorting classifier.",
+    "category": "Machine Learning",
+    "difficulty": "Advanced",
+    "estimated_hours": 2.5,
+    "prerequisites": ["Module 2 (How AI Learns)", "Module 3 (ML Fundamentals)", "Module 10 (Building AI Projects)"],
+    "tags": ["Machine Learning", "Computer Vision", "Classification"],
+    "problem_statement": "Municipal recycling facilities reject tons of recyclable items every week because consumers place contaminated materials (like greasy pizza boxes or plastic-coated paper cups) into standard paper recycling bins.",
+    "learning_objectives": [
+      "Define clean feature sets (material, transparency, rigidity, contamination level) for a classification problem.",
+      "Map out a supervised decision tree before training a model.",
+      "Understand false positives vs false negatives in environmental recycling triage."
+    ],
+    "steps": [
+      {
+        "step_number": 1,
+        "title": "Define Category Classes & Target Labels",
+        "instruction": "Specify 4 output classes: Recyclable Paper, Recyclable Plastic/Metal, Compostable Organics, and Landfill Trash.",
+        "deliverable": "Class definitions with edge-case criteria."
+      },
+      {
+        "step_number": 2,
+        "title": "Extract Machine-Readable Features",
+        "instruction": "Define at least 5 measurable attributes (e.g. Surface Grease Score 0-10, Resin Code 1-7, Flexibility, Light Transmission).",
+        "deliverable": "Feature specification table."
+      },
+      {
+        "step_number": 3,
+        "title": "Construct Rule-Based & ML Hybrid Logic",
+        "instruction": "Draft the decision logic that flags borderline items for human inspection rather than misdirecting entire batches.",
+        "deliverable": "Decision flow diagram or pseudocode."
+      },
+      {
+        "step_number": 4,
+        "title": "Evaluate Error Costs",
+        "instruction": "Analyze whether a False Positive (accepting greasy trash into clean paper) is more damaging than a False Negative (sending recyclable plastic to landfill).",
+        "deliverable": "Error tradeoff analysis paragraph."
+      }
+    ],
+    "example_io": {
+      "input_features": "Item: Greasy Corrugated Cardboard. Surface Grease: 7/10. Moisture: 4/10. Resin Code: None.",
+      "sample_output": "Classification: **COMPOSTABLE ORGANICS** (or Landfill if commercial composting is unavailable).\n- **Reasoning**: Paper mills cannot wash away oil and grease during pulp recycling; grease ruins the entire batch. However, cardboard is biodegradable in industrial compost."
+    },
+    "testing_checklist": [
+      "Are all 4 target categories covered by explicit rules or classifier thresholds?",
+      "Did the project evaluate the environmental cost of contamination vs waste?",
+      "Is there a confidence threshold where uncertain items trigger a manual check?"
+    ]
+  }
+]

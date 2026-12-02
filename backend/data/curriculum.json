@@ -1,0 +1,441 @@
+[
+  {
+    "id": 1,
+    "title": "Introduction to Artificial Intelligence",
+    "slug": "intro-to-ai",
+    "category": "Foundations",
+    "level": "Beginner",
+    "estimated_minutes": 15,
+    "icon": "Cpu",
+    "summary": "Discover what AI actually is, how it differs from traditional code, and why machines aren't magically conscious.",
+    "objectives": [
+      "Distinguish between Narrow AI and General AI (AGI)",
+      "Understand the difference between rule-based software and learned patterns",
+      "Recognize everyday examples of AI in search, social media, and translation"
+    ],
+    "explanation": "Artificial Intelligence refers to computer systems designed to perform tasks that typically require human intelligence—such as recognizing speech, identifying objects in images, translating languages, and making decisions. Traditional software follows strict 'If-Then' rules written explicitly by programmers. AI, by contrast, learns patterns directly from data. Right now, all AI in the world is 'Narrow AI' (specialized in specific tasks like playing chess or generating text), whereas 'Artificial General Intelligence' (human-level across any domain) remains theoretical.",
+    "key_takeaways": [
+      "Traditional code: Humans write the rules + data -> Output.",
+      "Machine learning: Data + Desired output -> AI figures out the rules.",
+      "All existing AI is Narrow AI (specialized), not sentient or omniscient."
+    ],
+    "practical_examples": [
+      {
+        "domain": "Music Streaming",
+        "description": "Spotify doesn't have a human manually creating your Discover Weekly playlist; an AI model analyzes songs you repeat and recommends tracks mathematically similar."
+      },
+      {
+        "domain": "Spam Filtering",
+        "description": "Your email filters spam by learning patterns in millions of reported junk messages rather than relying on a single static list of bad words."
+      }
+    ],
+    "worked_example": {
+      "title": "Distinguishing Rule-Based from AI Code",
+      "scenario": "A hospital wants a program to alert doctors if a patient's temperature is abnormal.",
+      "rule_based_approach": "if temperature > 38.0: trigger_fever_alarm() # Simple rule, works reliably for fixed thresholds.",
+      "ai_approach": "Feed 10,000 patient vitals (heart rate, blood pressure, oxygen) over time into a model to detect sepsis 6 hours before fever appears.",
+      "lesson": "Use rules for simple fixed logic; use AI when complex multi-variable patterns are impossible for humans to write by hand."
+    },
+    "interactive_activity": {
+      "type": "classification_quiz",
+      "component": "ClassificationSimulator",
+      "title": "Is It AI or Traditional Code?",
+      "instructions": "Test your intuition! Review 4 everyday tech features and decide whether they run on hardcoded rules or machine learning models."
+    }
+  },
+  {
+    "id": 2,
+    "title": "How AI Learns",
+    "slug": "how-ai-learns",
+    "category": "Foundations",
+    "level": "Beginner",
+    "estimated_minutes": 20,
+    "icon": "Network",
+    "summary": "Peek under the hood of neural networks, training data, weights, and mathematical optimization.",
+    "objectives": [
+      "Understand how artificial neural networks take inputs and produce outputs",
+      "Learn what 'weights' and 'loss functions' mean in simple terms",
+      "Explore why high-quality, representative data is essential for learning"
+    ],
+    "explanation": "Artificial neural networks are inspired by biological brain cells (neurons) organized in layers. Each connection has a 'weight'—a mathematical dial that controls how important a specific signal is. When an AI model begins training, its dials are set randomly, so it makes wild guesses. When it guesses wrong, a 'loss function' measures the error, and an algorithm called gradient descent nudges the dials slightly closer to the correct answer. After repeating this millions of times over vast datasets, the model converges on accurate predictions.",
+    "key_takeaways": [
+      "Neurons calculate weighted sums and pass them through activation functions.",
+      "Training is an optimization game: minimizing error by adjusting dials (weights).",
+      "Garbage in, garbage out: If training data is flawed or biased, the model will learn those flaws."
+    ],
+    "practical_examples": [
+      {
+        "domain": "Handwritten Digit Recognition",
+        "description": "An image of the number '8' is split into 784 pixels. Each pixel brightness passes through layers of weights until the neuron labeled '8' fires with 98% confidence."
+      },
+      {
+        "domain": "Gaming NPCs",
+        "description": "Game bots learn to navigate obstacle courses by getting negative points for hitting walls and positive points for reaching checkpoints."
+      }
+    ],
+    "worked_example": {
+      "title": "Adjusting Weights in a Student Grade Predictor",
+      "scenario": "Predict whether a student passes based on Study Hours (H) and Sleep Hours (S).",
+      "formula": "Score = (Weight_H * Hours) + (Weight_S * Sleep) + Bias",
+      "step_1": "Initial random weights: W_H = 0.1, W_S = 0.8. Prediction: 45 (Student actually scored 85). Error = 40.",
+      "step_2": "Optimizer nudges W_H up to 0.7 and W_S to 0.3. New prediction: 82. Error drops to 3.",
+      "lesson": "Neural networks are gigantic versions of this dial-tuning process with billions of parameters."
+    },
+    "interactive_activity": {
+      "type": "weights_simulation",
+      "component": "TokenVisualizer",
+      "title": "Neural Dial Tuning Simulator",
+      "instructions": "Interact with dials to see how weight adjustments change prediction accuracy in real time."
+    }
+  },
+  {
+    "id": 3,
+    "title": "Machine Learning Fundamentals",
+    "slug": "ml-fundamentals",
+    "category": "Machine Learning",
+    "level": "Intermediate",
+    "estimated_minutes": 20,
+    "icon": "Workflow",
+    "summary": "Master the three primary learning paradigms: Supervised, Unsupervised, and Reinforcement Learning.",
+    "objectives": [
+      "Compare Supervised, Unsupervised, and Reinforcement Learning",
+      "Identify real-world use cases for regression vs classification",
+      "Recognize overfitting and underfitting in predictive models"
+    ],
+    "explanation": "Machine learning is categorized into three major families based on how feedback is provided. In Supervised Learning, the model learns from labeled datasets (like images labeled 'cat' or 'dog'). In Unsupervised Learning, there are no labels; the model groups similar items together (like discovering customer shopping clusters). In Reinforcement Learning, an agent learns by trial and error in an environment, earning rewards for good actions and penalties for mistakes.",
+    "key_takeaways": [
+      "Supervised = Learning with a teacher and answer key (Classification & Regression).",
+      "Unsupervised = Finding hidden patterns and clusters without labels.",
+      "Reinforcement = Learning through trial, error, and reward signals."
+    ],
+    "practical_examples": [
+      {
+        "domain": "Supervised",
+        "description": "Self-driving car computer vision identifying pedestrians from millions of human-annotated bounding boxes."
+      },
+      {
+        "domain": "Unsupervised",
+        "description": "E-commerce grouping millions of shoppers into 5 distinct behavioral segments without pre-set tags."
+      },
+      {
+        "domain": "Reinforcement",
+        "description": "AlphaGo mastering the game of Go by playing millions of games against copies of itself."
+      }
+    ],
+    "worked_example": {
+      "title": "Overfitting in School Exam Prep",
+      "scenario": "A student memorizes the exact answers to last year's practice test (100% on practice) but fails the real exam because the numbers changed.",
+      "ml_concept": "This is Overfitting: memorizing training noise instead of learning general patterns. A well-trained model generalizes to unseen test data."
+    },
+    "interactive_activity": {
+      "type": "ml_matcher",
+      "component": "ClassificationSimulator",
+      "title": "ML Paradigm Matcher",
+      "instructions": "Categorize 6 real-world challenges into Supervised, Unsupervised, or Reinforcement Learning."
+    }
+  },
+  {
+    "id": 4,
+    "title": "Generative AI and Large Language Models",
+    "slug": "generative-ai",
+    "category": "Generative AI",
+    "level": "Intermediate",
+    "estimated_minutes": 25,
+    "icon": "Sparkles",
+    "summary": "Explore how Large Language Models generate text, break down sentences into tokens, and calculate next-token probabilities.",
+    "objectives": [
+      "Understand what Large Language Models (LLMs) and diffusion models do",
+      "Explain tokenization and next-token prediction mathematically",
+      "Demystify the Transformer architecture in accessible terms"
+    ],
+    "explanation": "Generative AI models create new content—text, code, audio, and images—rather than just classifying existing files. Large Language Models (LLMs) like GPT-4, Gemini, and Claude are trained on massive text corpora using the Transformer architecture. Before an LLM reads text, words are converted into chunks called 'tokens' (roughly 3-4 letters each). The model's core job is next-token prediction: given the preceding sequence of tokens, calculate a probability distribution over the entire vocabulary for what token comes next.",
+    "key_takeaways": [
+      "LLMs don't 'know' truths or have beliefs; they are probabilistic next-token predictors.",
+      "Tokenization turns words into numbers (vectors in high-dimensional space).",
+      "Transformers use an 'attention mechanism' to determine which previous words matter most."
+    ],
+    "practical_examples": [
+      {
+        "domain": "Writing Assistance",
+        "description": "Given 'The capital of France is...', the token 'Paris' receives a 99.2% probability score based on patterns in training text."
+      },
+      {
+        "domain": "Image Generation",
+        "description": "Diffusion models start with pure visual static (noise) and iteratively remove noise step-by-step to reveal an image matching your prompt."
+      }
+    ],
+    "worked_example": {
+      "title": "Calculating Next Token Probabilities",
+      "prompt_prefix": "She picked up her backpack and walked to...",
+      "candidate_tokens": [
+        {"token": " school", "probability": "68%"},
+        {"token": " the", "probability": "18%"},
+        {"token": " bus", "probability": "9%"},
+        {"token": " Mars", "probability": "0.01%"}
+      ],
+      "lesson": "High-probability tokens create realistic sentences, but temperature settings can introduce creative variations."
+    },
+    "interactive_activity": {
+      "type": "token_visualizer",
+      "component": "TokenVisualizer",
+      "title": "Live Token Inspector",
+      "instructions": "Type any sentence to see how an LLM splits it into discrete tokens and assigns numeric embeddings."
+    }
+  },
+  {
+    "id": 5,
+    "title": "Prompt Engineering",
+    "slug": "prompt-engineering",
+    "category": "Prompting",
+    "level": "Intermediate",
+    "estimated_minutes": 25,
+    "icon": "Terminal",
+    "summary": "Learn the CLEAR prompting framework to get accurate, structured, and insightful answers from AI assistants.",
+    "objectives": [
+      "Apply the CLEAR prompting framework (Context, Limit, Expectation, Audience, Refinement)",
+      "Use few-shot prompting and system role definitions effectively",
+      "Prevent vague or rambling answers with strict output formats"
+    ],
+    "explanation": "Prompt engineering is the craft of structuring input text to guide a generative model toward desired outputs. Because LLMs predict tokens based on context, providing rich context, persona constraints, and output formatting guidelines dramatically increases precision. Beginners write single-sentence vague questions like 'Explain photosynthesis'. Expert students write: 'Act as a biology teacher for a 9th-grade class. Explain photosynthesis in 3 bullet points, using a solar battery analogy, under 150 words.'",
+    "key_takeaways": [
+      "Role + Context + Clear Task + Constraints = High Quality Output.",
+      "Few-Shot Prompting: Providing 1 or 2 concrete examples inside your prompt beats long explanations.",
+      "Specify what NOT to do (negative constraints) to prevent hallucinations."
+    ],
+    "practical_examples": [
+      {
+        "domain": "Study Summaries",
+        "bad_prompt": "Tell me about the American Revolution.",
+        "good_prompt": "Create a 5-point chronological summary of key causes of the American Revolution (1765-1775) suitable for high school history review. Include one sentence on the economic impact of the Stamp Act."
+      }
+    ],
+    "worked_example": {
+      "title": "Transforming a Weak Prompt into a Pro Prompt",
+      "original": "Write a python script for my homework.",
+      "refined": "Act as a patient Python tutor. Write a Python function `calculate_average(scores)` that ignores scores below zero. Include type hints, docstrings, and 3 test cases. Do not use external libraries.",
+      "result": "Clean, educational, and instantly runnable code with clear comments."
+    },
+    "interactive_activity": {
+      "type": "prompt_sandbox",
+      "component": "PromptSandbox",
+      "title": "Interactive Prompt Sandbox",
+      "instructions": "Refine weak prompts using our live CLEAR framework analyzer and watch your prompt clarity score rise."
+    }
+  },
+  {
+    "id": 6,
+    "title": "AI Limitations and Hallucinations",
+    "slug": "limitations-hallucinations",
+    "category": "Critical Thinking",
+    "level": "Intermediate",
+    "estimated_minutes": 20,
+    "icon": "AlertTriangle",
+    "summary": "Understand why AI models sound confident even when completely inventing fake facts, quotes, and research papers.",
+    "objectives": [
+      "Define AI hallucinations and identify why they happen",
+      "Recognize the 'Confidence Trap' in AI conversational tone",
+      "Identify high-risk topics where AI answers must never be trusted blindly"
+    ],
+    "explanation": "An AI hallucination occurs when an LLM generates statements that are grammatically fluent and authoritative, but factually false. This is not a glitch; it is a fundamental property of next-token prediction. The model has no internal sensor for truth—it only knows linguistic coherence. If a plausible-sounding scientific citation follows the grammar of real citations, the model will cheerfully synthesize a fake author, fake journal title, and fake volume number. Understanding this limitation turns you from a naive consumer into an empowered critic.",
+    "key_takeaways": [
+      "Fluency does not equal accuracy. AI speaks with equal confidence when right and when hallucinating.",
+      "LLMs have knowledge cutoff dates and no live real-world consciousness.",
+      "High-risk domains: Medical advice, legal statutes, historical citations, and mathematical calculations."
+    ],
+    "practical_examples": [
+      {
+        "domain": "Fake Academic Citations",
+        "description": "Asking an AI for '3 recent peer-reviewed studies on microplastics in teen diets' often yields real-sounding paper titles with fabricated DOI links."
+      },
+      {
+        "domain": "Invented Historical Events",
+        "description": "An AI once claimed that the Golden Gate Bridge was built across the English Channel because both were prominent geographic features in its training data."
+      }
+    ],
+    "worked_example": {
+      "title": "Deconstructing a Confident Hallucination",
+      "ai_output": "'According to Dr. Emily Vance’s 2021 study in the Journal of Cybernetics, 84% of high schoolers prefer holographic keyboards.'",
+      "red_flags": [
+        "Sounds very specific (84%, named doctor).",
+        "Dr. Emily Vance does not exist in any publication directory.",
+        "Journal of Cybernetics ceased publication in 1980.",
+        "Takeaway: The model strung together statistical sounding words to satisfy the prompt."
+      ]
+    },
+    "interactive_activity": {
+      "type": "hallucination_detector",
+      "component": "HallucinationDetector",
+      "title": "Spot the Hallucination Challenge",
+      "instructions": "Inspect 4 AI-generated paragraphs, find the fabricated claims, and highlight the red flags."
+    }
+  },
+  {
+    "id": 7,
+    "title": "AI Fact-Checking and Verification",
+    "slug": "fact-checking",
+    "category": "Critical Thinking",
+    "level": "Intermediate",
+    "estimated_minutes": 20,
+    "icon": "SearchCheck",
+    "summary": "Master the SIFT method and source triangulation to verify AI claims with speed and precision.",
+    "objectives": [
+      "Apply the SIFT method (Stop, Investigate source, Find better coverage, Trace claims)",
+      "Practice lateral reading to verify claims outside the AI chat window",
+      "Build a personal verification workflow for school research"
+    ],
+    "explanation": "Whenever you use AI for homework, essays, or decision-making, you are the editor-in-chief. The SIFT framework, developed by digital literacy researcher Mike Caulfield, is your ultimate defense: 1. STOP: Don't accept claims immediately. 2. INVESTIGATE the source: Who originally said it? 3. FIND better coverage: Do established encyclopedias, government databases, or peer-reviewed journals confirm it? 4. TRACE claims back to the primary source: Never cite 'ChatGPT told me'—cite the original research.",
+    "key_takeaways": [
+      "Lateral Reading: Open 3 browser tabs to verify a claim before including it in your work.",
+      "Triangulation: A claim is only credible if supported by two independent, reputable sources.",
+      "You bear 100% of the responsibility for what you submit under your name."
+    ],
+    "practical_examples": [
+      {
+        "domain": "Science Project Verification",
+        "scenario": "AI says: 'The speed of sound in helium is 965 m/s.'",
+        "action": "Open NIST chemistry webbook or hyperphysics.phy-astr.gsu.edu to check the formula and confirm the actual temperature-dependent figure."
+      }
+    ],
+    "worked_example": {
+      "title": "Applying SIFT to an AI Historical Summary",
+      "claim": "AI claims Thomas Edison invented the first radar system in 1904.",
+      "step_s": "Stop. Edison is famous for lightbulbs and phonographs, radar seems out of place.",
+      "step_i": "Search 'radar invention timeline'.",
+      "step_f": "Find coverage: Christian Hülsmeyer patented early spark-gap radar in Germany in 1904. Edison had no involvement.",
+      "step_t": "Trace origin: The model confused Edison's electric patents with German naval radar patents."
+    },
+    "interactive_activity": {
+      "type": "fact_check_checklist",
+      "component": "FactCheckChecklist",
+      "title": "Interactive Fact-Checking Protocol",
+      "instructions": "Walk through a real verification workflow step-by-step to approve or reject a suspicious AI statement."
+    }
+  },
+  {
+    "id": 8,
+    "title": "Responsible and Ethical AI",
+    "slug": "responsible-ethics",
+    "category": "Ethics & Society",
+    "level": "Advanced",
+    "estimated_minutes": 25,
+    "icon": "ShieldAlert",
+    "summary": "Explore bias in training data, student privacy safeguards, copyright dilemmas, and academic honesty.",
+    "objectives": [
+      "Identify algorithmic bias and its real-world impact on marginalized communities",
+      "Protect your personal privacy and sensitive data when interacting with AI platforms",
+      "Distinguish between responsible AI collaboration and academic dishonesty"
+    ],
+    "explanation": "Because AI models learn from human text scraped from the internet, they reflect human prejudices, stereotypes, and historical imbalances. Facial recognition systems, for instance, historically performed poorly on darker skin tones because training datasets lacked diverse representation. Furthermore, anything you type into a public AI tool can be logged and used for future model training. Responsible AI users protect their private info, credit artists whose work was used in training, and use AI to augment their thinking rather than replace their integrity.",
+    "key_takeaways": [
+      "AI is not neutral; training data encodes societal biases.",
+      "Never enter your real name, address, passwords, or personal family medical info into public AI chats.",
+      "Academic Integrity rule of thumb: Use AI as a brainstorming partner or tutor, never submit AI text as your own writing."
+    ],
+    "practical_examples": [
+      {
+        "domain": "Hiring Algorithms",
+        "description": "An AI resume screener trained on 10 years of tech resumes penalized resumes containing the word 'women’s' (e.g. 'women’s chess club captain') because past hires were predominantly male."
+      },
+      {
+        "domain": "Art and Intellectual Property",
+        "description": "Diffusion models trained on artwork without artist consent spark vital debates over attribution and economic compensation."
+      }
+    ],
+    "worked_example": {
+      "title": "Ethical Dilemma: The History Essay",
+      "scenario": "You have a 1,500-word history essay due tomorrow morning. You are exhausted.",
+      "option_a": "Ask AI to write the essay and submit it. (Unethical: Academic dishonesty, zero learning, risk of suspension).",
+      "option_b": "Ask AI: 'Critique my essay outline, suggest 2 opposing arguments historians make, and quiz me on the key dates.' (Ethical: High learning, AI acts as an intellectual sparring partner).",
+      "lesson": "True creators use AI to elevate their skills, not to bypass effort."
+    },
+    "interactive_activity": {
+      "type": "bias_spotter",
+      "component": "BiasSpotter",
+      "title": "Bias Detective Dilemma Lab",
+      "instructions": "Analyze 3 realistic societal AI scenarios and choose the most ethical, responsible path forward."
+    }
+  },
+  {
+    "id": 9,
+    "title": "AI Tools and Practical Applications",
+    "slug": "tools-applications",
+    "category": "Practical Skills",
+    "level": "Intermediate",
+    "estimated_minutes": 20,
+    "icon": "Wrench",
+    "summary": "Survey modern AI tooling across coding, research, writing, and multimedia, choosing the right tool for each task.",
+    "objectives": [
+      "Map real-world tasks to the most suitable category of AI tool",
+      "Understand how coding copilots, research synthesis tools, and vision models work",
+      "Establish safe, productive daily workflows"
+    ],
+    "explanation": "The AI ecosystem extends far beyond single chatbots. Developers use code completion copilots to write boilerplate syntax. Researchers use vector-search literature tools to find papers with semantic understanding. Creatives combine vector graphics, music generators, and prompt-driven video editing. The key skill is matching the task to the right tool: LLMs for text structuring, computer vision for object detection, and dedicated statistical models for numerical predictions.",
+    "key_takeaways": [
+      "Choose specialized tools: Chatbots for conversation, Copilots for syntax, RAG systems for documents.",
+      "Understand Retrieval-Augmented Generation (RAG): connecting an AI model to specific trusted documents to stop hallucinations.",
+      "Always verify code suggestions: AI code can contain subtle security vulnerabilities."
+    ],
+    "practical_examples": [
+      {
+        "domain": "Coding Companions",
+        "description": "AI code assistants suggest auto-completions for repetitive loops, but the programmer must test edge cases and logic."
+      },
+      {
+        "domain": "Accessibility",
+        "description": "Vision models describe surroundings in audio for visually impaired students using smartphone cameras."
+      }
+    ],
+    "worked_example": {
+      "title": "Choosing the Right AI Tool for a Science Fair",
+      "goal": "Build an app that identifies invasive plants in local parks.",
+      "wrong_choice": "Asking a basic text LLM to look at an image description.",
+      "right_choice": "Use a Convolutional Neural Network (CNN) or pre-trained Vision Transformer API specialized in botanical taxonomy.",
+      "lesson": "Specialized vision models excel at image classification; text LLMs excel at explaining the findings."
+    },
+    "interactive_activity": {
+      "type": "tool_matrix",
+      "component": "ClassificationSimulator",
+      "title": "Tool Selection Challenge",
+      "instructions": "Match 5 project goals with the ideal AI technology stack."
+    }
+  },
+  {
+    "id": 10,
+    "title": "Building Your First AI Project",
+    "slug": "building-ai-projects",
+    "category": "Creation & Capstone",
+    "level": "Advanced",
+    "estimated_minutes": 30,
+    "icon": "Rocket",
+    "summary": "Transition from an AI consumer to an AI creator by architecting, scaffolding, and evaluating your own AI project.",
+    "objectives": [
+      "Structure an AI project from problem framing to deployment",
+      "Design safe system prompts and guardrails for user interactions",
+      "Evaluate model performance with rigorous testing checklists"
+    ],
+    "explanation": "Becoming an AI creator means moving from typing queries into someone else’s app to building applications that solve real community challenges. A great AI project follows four phases: 1. Problem Definition (What exact problem needs solving? Can rules solve it without AI?), 2. Architecture & Prompt Design (System instructions, inputs, expected outputs), 3. Guardrails & Safety (What should the assistant refuse to do?), and 4. Testing & Evaluation (Testing with weird, adversarial, and edge-case inputs).",
+    "key_takeaways": [
+      "Don't use AI if a simple rule or formula solves the problem more reliably.",
+      "System Prompts set the boundaries, tone, and guardrails for your AI application.",
+      "Red-teaming: Test your project by deliberately trying to break it with tricky inputs."
+    ],
+    "practical_examples": [
+      {
+        "domain": "Community Project",
+        "description": "A high school student built an SMS bot that summarizes local recycling rules for elderly neighbors who don't use smartphones."
+      }
+    ],
+    "worked_example": {
+      "title": "Architecting an AI Homework Coach",
+      "system_prompt": "You are a Socratic tutor for middle school algebra. Never give the final numerical answer directly. Instead, ask one guiding question at a time to help the student find the solution.",
+      "guardrail": "If the student asks: 'Just give me the answer, I have 5 minutes', reply: 'I know you are in a rush, but let's take just one quick step: What is the first operation you should perform on both sides?'",
+      "evaluation_metric": "Did the student arrive at the answer independently? 100% success rate on test trials."
+    },
+    "interactive_activity": {
+      "type": "project_blueprint",
+      "component": "PromptSandbox",
+      "title": "Interactive Project Blueprint Builder",
+      "instructions": "Draft your system prompt, define user inputs, establish safety guardrails, and generate an evaluation rubric."
+    }
+  }
+]

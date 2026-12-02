@@ -1,0 +1,164 @@
+[
+  {
+    "id": "hallucinations-fact-checking",
+    "title": "AI Hallucinations & Fact-Checking",
+    "summary": "Why AI models invent facts with total confidence, and how to spot them using lateral reading.",
+    "icon": "SearchCheck",
+    "core_principles": [
+      "Fluency does not equal veracity: grammatical perfection hides factual invention.",
+      "Always check primary source documents and peer-reviewed journals.",
+      "Triangulate claims across at least two independent, reputable sources."
+    ],
+    "scenario": {
+      "title": "The Ghost Citation",
+      "situation": "You asked an AI for three sources on renewable energy. It gave you a detailed paper title by 'Dr. Marcus Vance, Oxford Energy Review, 2023'. Your teacher requires full citations.",
+      "options": [
+        {
+          "text": "Copy the citation into your bibliography. If the AI generated it, it must be in Oxford's database.",
+          "correct": false,
+          "debrief": "Unsafe! AI models frequently synthesize plausible-sounding academic citations that don't exist. You risk being penalized for fabricated sources."
+        },
+        {
+          "text": "Search the Oxford Energy Review and Google Scholar to verify the paper, author, and DOI exist before citing.",
+          "correct": true,
+          "debrief": "Spot on! Verifying before citing is the gold standard of responsible scholarship."
+        }
+      ]
+    }
+  },
+  {
+    "id": "privacy-personal-data",
+    "title": "Privacy & Personal Data Protection",
+    "summary": "Protecting your personal identifiable information, family privacy, and digital footprint in public AI tools.",
+    "icon": "ShieldAlert",
+    "core_principles": [
+      "Public AI inputs are logged on corporate servers and may be used for model retraining.",
+      "Never input your full name, home address, phone numbers, passwords, or financial cards.",
+      "Anonymize real-world project data before pasting it into an AI prompt."
+    ],
+    "scenario": {
+      "title": "The Resume Polish",
+      "situation": "You want an AI to critique your summer job resume, which includes your home street address, phone number, and school name.",
+      "options": [
+        {
+          "text": "Paste the complete document with all your personal contact info directly into the chat.",
+          "correct": false,
+          "debrief": "High privacy risk! You have just disclosed personally identifiable information to a third-party server."
+        },
+        {
+          "text": "Replace your name with '[Student Name]', address with '[City, State]', and phone with '[XXX-XXX-XXXX]' before sending.",
+          "correct": true,
+          "debrief": "Excellent practice! Redacting sensitive personal data lets you get feedback while preserving your digital privacy."
+        }
+      ]
+    }
+  },
+  {
+    "id": "bias-fairness",
+    "title": "Algorithmic Bias & Fairness",
+    "summary": "Understanding how training data reflects societal inequities and how to audit models for fairness.",
+    "icon": "Scale",
+    "core_principles": [
+      "Algorithms are not neutral: they learn historical inequalities and human prejudices present in text datasets.",
+      "Representative diversity in datasets is vital for equitable outputs.",
+      "Always challenge automated decisions that impact human livelihoods or opportunities."
+    ],
+    "scenario": {
+      "title": "The Student Council Screening",
+      "situation": "Your school uses an experimental AI to screen candidate speeches for student council president. The AI consistently scores speeches written by male candidates 15% higher in 'authority'.",
+      "options": [
+        {
+          "text": "Accept the result because computers are purely objective and free from human prejudice.",
+          "correct": false,
+          "debrief": "Flawed assumption! The training data likely contained historical speeches predominantly delivered by men, teaching the model a biased definition of 'authority'."
+        },
+        {
+          "text": "Flag the scoring discrepancy to faculty, request a rubric audit, and demand human deliberation.",
+          "correct": true,
+          "debrief": "Bravo! Standing up to algorithmic bias ensures human agency and fair opportunity for all students."
+        }
+      ]
+    }
+  },
+  {
+    "id": "academic-integrity",
+    "title": "Academic Integrity & Genuine Learning",
+    "summary": "Using AI as an intellectual coach and sparring partner without surrendering your own cognitive development.",
+    "icon": "GraduationCap",
+    "core_principles": [
+      "The goal of education is building your brain's neural pathways, not outsourcing thinking to a server.",
+      "AI is permitted for brainstorming, outlining, and tutoring, but submitting AI text as your own is plagiarism.",
+      "Be transparent: disclose AI collaboration when permitted by your school policy."
+    ],
+    "scenario": {
+      "title": "The Midnight Essay Panic",
+      "situation": "It's 11:30 PM, your literary analysis on Lord of the Flies is due at midnight, and you haven't written the concluding section.",
+      "options": [
+        {
+          "text": "Generate the entire conclusion with AI, copy-paste it, and hope your teacher's detector doesn't trigger.",
+          "correct": false,
+          "debrief": "Unethical and risky. You surrender the chance to synthesize your own insights and risk academic discipline."
+        },
+        {
+          "text": "Prompt the AI to ask you 3 Socratic questions about William Golding's themes, quickly type your own reflections, and cite the tutor session if required.",
+          "correct": true,
+          "debrief": "Empowered learning! You used AI as an accelerator for your own ideas, preserving your integrity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "deepfakes-misinformation",
+    "title": "Deepfakes & Synthetic Media",
+    "summary": "Dissecting manipulated audio, synthetic video, and viral AI disinformation.",
+    "icon": "Video",
+    "core_principles": [
+      "Seeing is no longer believing: voice clones and realistic video can be generated in seconds.",
+      "Look for visual artifacts: unnatural blinking, ear asymmetry, blurry hand knuckles, or robotic audio cadence.",
+      "Never repost sensational breaking news clips until verified by multiple mainstream journalism newsrooms."
+    ],
+    "scenario": {
+      "title": "The Viral School Cancellation Clip",
+      "situation": "A video of your school principal appears on TikTok declaring tomorrow an unscheduled holiday due to boiler failure. The lips move slightly unnaturally.",
+      "options": [
+        {
+          "text": "Turn off your alarm and stay in bed; the video looks convincing enough.",
+          "correct": false,
+          "debrief": "You'll be marked truant! Synthetic voice clones and lip-sync tools are trivial to produce for pranks."
+        },
+        {
+          "text": "Check the official school district portal or email notification before assuming the video is authentic.",
+          "correct": true,
+          "debrief": "Wise move! Authentic institutional announcements always come through verified official communication channels."
+        }
+      ]
+    }
+  },
+  {
+    "id": "human-agency",
+    "title": "Human Agency & the Human-in-the-Loop",
+    "summary": "Keeping humans accountable, empathetic, and in the driver's seat of decision-making.",
+    "icon": "UserCheck",
+    "core_principles": [
+      "AI is a cognitive bicycle, not the driver. Humans retain ethical and legal responsibility.",
+      "Empathy, ethics, and contextual nuance cannot be computed by statistical matrix multiplication.",
+      "Become a creator who shapes AI for human flourishing, not a passive consumer."
+    ],
+    "scenario": {
+      "title": "The Automated Grading Dilemma",
+      "situation": "A school proposes replacing teacher feedback entirely with an automated AI essay grading bot to save budget.",
+      "options": [
+        {
+          "text": "Support it because AI grades instantaneously and never gets tired.",
+          "correct": false,
+          "debrief": "Automated grading lacks human empathy, cannot recognize creative non-standard thinking, and rewards prompt gaming rather than genuine voice."
+        },
+        {
+          "text": "Advocate for a Human-in-the-Loop model: AI handles basic grammar checks, but human teachers provide substantive mentoring and final evaluation.",
+          "correct": true,
+          "debrief": "Balanced wisdom! Human-in-the-loop leverages automation speed while keeping human wisdom and compassion central."
+        }
+      ]
+    }
+  }
+]

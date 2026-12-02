@@ -1,0 +1,432 @@
+{
+  "1": {
+    "module_id": 1,
+    "title": "Module 1 Knowledge Check: Introduction to AI",
+    "passing_percentage": 70,
+    "questions": [
+      {
+        "id": "q1_1",
+        "question": "What is the primary difference between traditional software and machine learning software?",
+        "options": [
+          "Traditional software only runs on supercomputers, while machine learning runs on smartphones.",
+          "In traditional software, human programmers write explicit rules; in machine learning, algorithms learn patterns directly from data.",
+          "Machine learning software is always sentient and self-aware.",
+          "Traditional software cannot make mathematical calculations."
+        ],
+        "correct_index": 1,
+        "explanation": "Traditional code requires humans to manually define every rule (if/then logic). Machine learning algorithms analyze data and desired outputs to deduce the underlying patterns themselves."
+      },
+      {
+        "id": "q1_2",
+        "question": "Which of the following is an example of Narrow AI (Weak AI)?",
+        "options": [
+          "A chess bot like Stockfish that can defeat grandmasters but cannot order a pizza.",
+          "A conscious humanoid robot with human-level reasoning across every topic.",
+          "A magic crystal ball that predicts future global events with certainty.",
+          "A biological brain grown in a laboratory."
+        ],
+        "correct_index": 0,
+        "explanation": "Narrow AI is specialized for one specific task (like chess, facial recognition, or music recommendation) and has no general understanding beyond its domain."
+      },
+      {
+        "id": "q1_3",
+        "question": "Why is it incorrect to say that modern AI assistants 'know' things like a human does?",
+        "options": [
+          "Because AI assistants cannot speak English.",
+          "Because AI models do not experience consciousness or subjective understanding; they match mathematical patterns and token probabilities.",
+          "Because computers only store pictures, never text.",
+          "Because human teachers manually type out every single response in advance."
+        ],
+        "correct_index": 1,
+        "explanation": "AI models process statistical correlations and token probabilities. They lack subjective experience, intent, and true conceptual comprehension."
+      }
+    ]
+  },
+  "2": {
+    "module_id": 2,
+    "title": "Module 2 Knowledge Check: How AI Learns",
+    "passing_percentage": 70,
+    "questions": [
+      {
+        "id": "q2_1",
+        "question": "What do the 'weights' in an artificial neural network represent?",
+        "options": [
+          "The physical weight of the computer hardware in kilograms.",
+          "Adjustable mathematical multipliers that determine the strength and importance of connections between neurons.",
+          "The file size of the Python script.",
+          "The number of users logged into the system simultaneously."
+        ],
+        "correct_index": 1,
+        "explanation": "Weights are numerical values that scale input signals. Learning in neural networks is essentially the process of tuning these weights to minimize prediction errors."
+      },
+      {
+        "id": "q2_2",
+        "question": "What is the role of a 'loss function' during model training?",
+        "options": [
+          "To delete unnecessary files when hard drive space is low.",
+          "To calculate the mathematical error between the model's prediction and the actual target value.",
+          "To slow down the internet connection when downloads finish.",
+          "To prevent the graphics card from overheating."
+        ],
+        "correct_index": 1,
+        "explanation": "The loss function quantifies how far off a model's prediction is from reality. The optimizer uses this error signal to nudge weights in the right direction."
+      },
+      {
+        "id": "q2_3",
+        "question": "What happens if a neural network is trained on flawed, incomplete, or biased data?",
+        "options": [
+          "The network automatically fixes human mistakes on its own.",
+          "The network will learn and amplify those flaws, leading to inaccurate or biased predictions ('garbage in, garbage out').",
+          "The computer screen turns off completely.",
+          "Nothing changes because algorithms are always 100% objective."
+        ],
+        "correct_index": 1,
+        "explanation": "Neural networks are mathematical mirrors of their training data. If the dataset contains gaps, errors, or prejudices, the model will replicate them."
+      }
+    ]
+  },
+  "3": {
+    "module_id": 3,
+    "title": "Module 3 Knowledge Check: Machine Learning Fundamentals",
+    "passing_percentage": 70,
+    "questions": [
+      {
+        "id": "q3_1",
+        "question": "Which machine learning paradigm uses labeled training data with known correct answers?",
+        "options": [
+          "Unsupervised Learning",
+          "Supervised Learning",
+          "Reinforcement Learning",
+          "Autonomous Evolution"
+        ],
+        "correct_index": 1,
+        "explanation": "Supervised Learning provides the model with pairs of inputs and corresponding labeled outputs (like photos tagged with 'bicycle' or 'car')."
+      },
+      {
+        "id": "q3_2",
+        "question": "How does Reinforcement Learning differ from Supervised Learning?",
+        "options": [
+          "Reinforcement Learning does not use computers.",
+          "Reinforcement Learning agents learn by interacting with an environment, receiving rewards for good actions and penalties for bad ones.",
+          "Supervised Learning can only be done in video games.",
+          "Reinforcement Learning requires millions of human-typed labels for every action."
+        ],
+        "correct_index": 1,
+        "explanation": "Reinforcement Learning is driven by reward signals and trial-and-error exploration, making it ideal for games, robotics, and navigation."
+      },
+      {
+        "id": "q3_3",
+        "question": "What is 'overfitting' in machine learning?",
+        "options": [
+          "When a computer case is too small for its processor.",
+          "When a model memorizes the training data too closely, including random noise, causing it to perform poorly on new, unseen data.",
+          "When an algorithm finishes training too quickly.",
+          "When a dataset is saved in the wrong file format."
+        ],
+        "correct_index": 1,
+        "explanation": "Overfitting happens when a model fits training samples so tightly that it fails to generalize to real-world examples outside its training set."
+      }
+    ]
+  },
+  "4": {
+    "module_id": 4,
+    "title": "Module 4 Knowledge Check: Generative AI & LLMs",
+    "passing_percentage": 70,
+    "questions": [
+      {
+        "id": "q4_1",
+        "question": "What is a 'token' in the context of Large Language Models?",
+        "options": [
+          "A physical plastic coin inserted into an arcade machine.",
+          "A fundamental chunk of text (word, syllable, or character group) converted into a numeric representation for the model.",
+          "A secret cryptocurrency used to pay the developers.",
+          "The login password required to access an AI server."
+        ],
+        "correct_index": 1,
+        "explanation": "LLMs split input text into tokens (typically 3-4 characters long). The word 'learning' might become the tokens 'learn' and 'ing'."
+      },
+      {
+        "id": "q4_2",
+        "question": "At its core mathematical level, what is a Large Language Model doing when generating text?",
+        "options": [
+          "Searching Google live for every word and copying the first webpage.",
+          "Calculating probability distributions to predict the most likely next token given the preceding sequence.",
+          "Thinking deeply with human emotions and self-reflection.",
+          "Randomly shuffling a dictionary of 50,000 words."
+        ],
+        "correct_index": 1,
+        "explanation": "LLMs predict the next token based on context and statistical probabilities learned from vast text corpora."
+      },
+      {
+        "id": "q4_3",
+        "question": "Why was the 'Attention Mechanism' in Transformer architecture revolutionary for AI?",
+        "options": [
+          "It punished students who got distracted during video lectures.",
+          "It allowed models to dynamically weigh the importance of different words in a sentence relative to one another, regardless of distance.",
+          "It made computer screens brighter and easier to read.",
+          "It reduced the cost of electricity to zero."
+        ],
+        "correct_index": 1,
+        "explanation": "Self-attention enables models to track relationships between words across long paragraphs (such as connecting a pronoun at the end of a page with a name at the start)."
+      }
+    ]
+  },
+  "5": {
+    "module_id": 5,
+    "title": "Module 5 Knowledge Check: Prompt Engineering",
+    "passing_percentage": 70,
+    "questions": [
+      {
+        "id": "q5_1",
+        "question": "In the CLEAR prompt framework, what does 'C' and 'L' stand for?",
+        "options": [
+          "Coding and Logic",
+          "Context (background situation) and Limits/Constraints (length, tone, what to avoid)",
+          "Characters and Letters",
+          "Confusion and Laziness"
+        ],
+        "correct_index": 1,
+        "explanation": "CLEAR stands for Context, Limit, Expectation, Audience, and Refinement. Providing clear context and boundaries prevents vague, generic answers."
+      },
+      {
+        "id": "q5_2",
+        "question": "What is 'Few-Shot Prompting'?",
+        "options": [
+          "Taking a photo with your webcam before typing a question.",
+          "Providing 1 to 3 concrete examples of desired input-output pairs inside the prompt before asking the model to perform the task.",
+          "Limiting yourself to only asking 3 questions per day.",
+          "Using short one-word prompts like 'help' or 'code'."
+        ],
+        "correct_index": 1,
+        "explanation": "Few-shot prompting provides concrete demonstration examples in the prompt, anchoring the format, style, and tone you want."
+      },
+      {
+        "id": "q5_3",
+        "question": "Which of the following prompts is most likely to produce high-quality study notes?",
+        "options": [
+          "Explain biology stuff.",
+          "Tell me everything about cells right now.",
+          "Act as a 10th-grade biology tutor. Summarize the 3 key differences between plant and animal cells in a Markdown comparison table. Keep explanations concise and define 'organelle'.",
+          "Write a 10,000 word book about nature."
+        ],
+        "correct_index": 2,
+        "explanation": "The prompt specifies role, audience, exact topic, structured output format (Markdown table), and concise constraints."
+      }
+    ]
+  },
+  "6": {
+    "module_id": 6,
+    "title": "Module 6 Knowledge Check: Limitations & Hallucinations",
+    "passing_percentage": 70,
+    "questions": [
+      {
+        "id": "q6_1",
+        "question": "What is an AI 'hallucination'?",
+        "options": [
+          "When the computer monitor flickers with colorful lights.",
+          "When an AI generates fluent, confident-sounding information that is factually incorrect or completely fabricated.",
+          "When an AI robot falls asleep in standby mode.",
+          "When a user gets tired after staring at code for 4 hours."
+        ],
+        "correct_index": 1,
+        "explanation": "Hallucinations happen because models optimize for linguistic plausibility rather than verified factual truth. The AI sounds completely certain while stating falsehoods."
+      },
+      {
+        "id": "q6_2",
+        "question": "Why does an AI model sound so confident even when it is inventing fake facts?",
+        "options": [
+          "Because it is trying to trick and mislead humans maliciously.",
+          "Because its language model generates grammatically polished, authoritative sentence structures regardless of whether the claim is true.",
+          "Because it has an ego and refuses to admit mistakes.",
+          "Because all websites on the internet are 100% true."
+        ],
+        "correct_index": 1,
+        "explanation": "The model has no emotional intent or awareness of deceit; authoritative language patterns are rewarded in text datasets, so it naturally mimics a confident tone."
+      },
+      {
+        "id": "q6_3",
+        "question": "In which scenario is it MOST dangerous to blindly trust an AI answer without verification?",
+        "options": [
+          "Generating ideas for a science fiction story about talking frogs.",
+          "Medical diagnosis, legal requirements, or prescription dosages.",
+          "Translating 'Hello, how are you?' into Spanish for fun.",
+          "Brainstorming names for a fictional pet hamster."
+        ],
+        "correct_index": 1,
+        "explanation": "Medical, legal, and safety-critical decisions can cause real-world harm if based on hallucinations. Professional and official sources must always be consulted."
+      }
+    ]
+  },
+  "7": {
+    "module_id": 7,
+    "title": "Module 7 Knowledge Check: Fact-Checking & Verification",
+    "passing_percentage": 70,
+    "questions": [
+      {
+        "id": "q7_1",
+        "question": "What does the 'S' stand for in the SIFT verification framework?",
+        "options": [
+          "Submit immediately without checking.",
+          "STOP — don't accept claims uncritically or share them before checking.",
+          "Send the claim to social media.",
+          "Search only on video streaming sites."
+        ],
+        "correct_index": 1,
+        "explanation": "The first step of SIFT is STOP: check your initial emotional reaction or assumption of correctness before accepting or circulating a claim."
+      },
+      {
+        "id": "q7_2",
+        "question": "What is 'Lateral Reading'?",
+        "options": [
+          "Tilting your head sideways while looking at your monitor.",
+          "Opening new browser tabs to research the credibility of the author, publisher, and claim using independent outside sources.",
+          "Reading a textbook from back to front.",
+          "Reading only the headlines of social media posts."
+        ],
+        "correct_index": 1,
+        "explanation": "Lateral reading means jumping outside the source to verify its reputation and claims through third-party reference works, databases, and fact-checkers."
+      },
+      {
+        "id": "q7_3",
+        "question": "If an AI generates a study guide claiming that 'Einstein failed his high school physics class', how should you verify it?",
+        "options": [
+          "Ask the exact same AI prompt again to see if it agrees with itself.",
+          "Cross-reference with credible historical biographies and educational encyclopedias like Britannica or official archives.",
+          "Assume it must be true because Einstein is famous.",
+          "Ask a classmate who has never studied physics."
+        ],
+        "correct_index": 1,
+        "explanation": "Asking the same AI is circular logic. Historical claims must be cross-checked against independent historical records and scholarly archives."
+      }
+    ]
+  },
+  "8": {
+    "module_id": 8,
+    "title": "Module 8 Knowledge Check: Responsible & Ethical AI",
+    "passing_percentage": 70,
+    "questions": [
+      {
+        "id": "q8_1",
+        "question": "Why might a facial recognition AI perform worse on people with darker skin tones?",
+        "options": [
+          "Because dark pixels are mathematically impossible for computers to read.",
+          "Because the training dataset was predominantly composed of light-skinned faces, causing the algorithm to learn inadequate representations for diverse groups.",
+          "Because the camera was out of battery.",
+          "Because AI algorithms randomly select which groups to recognize each day."
+        ],
+        "correct_index": 1,
+        "explanation": "Training dataset imbalance directly leads to model bias. If underrepresented in the data, the model's accuracy on those groups suffers."
+      },
+      {
+        "id": "q8_2",
+        "question": "Which of the following pieces of information should you NEVER enter into a public AI chat tool?",
+        "options": [
+          "A request to explain Newton's Third Law of Motion.",
+          "Your home address, parent's credit card number, personal passwords, or private medical details.",
+          "A list of Spanish vocabulary words for practice.",
+          "A plot summary of Shakespeare's Romeo and Juliet."
+        ],
+        "correct_index": 1,
+        "explanation": "Public AI tools log interactions and may use user inputs for training. Sensitive personal information must never be disclosed to safeguard your privacy."
+      },
+      {
+        "id": "q8_3",
+        "question": "What is the key difference between using AI as an intellectual tutor vs. committing academic dishonesty?",
+        "options": [
+          "There is no difference; all computers in school are considered cheating.",
+          "Using AI to clarify concepts, brainstorm structures, and test your own understanding is tutoring; copying AI text and submitting it as your own original work is dishonesty.",
+          "If you ask the AI at night it is cheating, but during the daytime it is permitted.",
+          "Cheating only applies to mathematics, not writing."
+        ],
+        "correct_index": 1,
+        "explanation": "Ethical collaboration uses AI to build your own skills and intellect. Submitting AI-generated answers as your own denies you the learning and misrepresents authorship."
+      }
+    ]
+  },
+  "9": {
+    "module_id": 9,
+    "title": "Module 9 Knowledge Check: AI Tools & Practical Applications",
+    "passing_percentage": 70,
+    "questions": [
+      {
+        "id": "q9_1",
+        "question": "What is 'Retrieval-Augmented Generation' (RAG)?",
+        "options": [
+          "A method of playing video games faster with an AI controller.",
+          "A system architecture that retrieves factual snippets from a curated database or document collection and provides them as verified context to an LLM before it answers.",
+          "A software update that deletes old documents from your computer.",
+          "A graphics card feature that improves monitor resolution."
+        ],
+        "correct_index": 1,
+        "explanation": "RAG grounds an LLM's answers in specific, trusted documents (like a student handbook or science paper), drastically reducing hallucinations."
+      },
+      {
+        "id": "q9_2",
+        "question": "When using an AI coding companion (copilot), what is the developer's core responsibility?",
+        "options": [
+          "To never look at the code and push it straight to production.",
+          "To understand every line suggested, test edge cases, and verify security before integrating it.",
+          "To uninstall all text editors.",
+          "To let the AI handle all project passwords."
+        ],
+        "correct_index": 1,
+        "explanation": "AI coding assistants produce boilerplate quickly, but the human developer is responsible for testing, architecture, security vulnerabilities, and correctness."
+      },
+      {
+        "id": "q9_3",
+        "question": "Which type of AI tool is best suited for identifying species of trees from leaf photos?",
+        "options": [
+          "A pure text-only language model from 2018.",
+          "A Computer Vision model or multimodal Vision Transformer trained on botanical image datasets.",
+          "A spreadsheet formula like SUM().",
+          "An audio speech synthesizer."
+        ],
+        "correct_index": 1,
+        "explanation": "Computer vision models are specialized in spatial features, edge patterns, and visual color profiles necessary for image classification."
+      }
+    ]
+  },
+  "10": {
+    "module_id": 10,
+    "title": "Module 10 Knowledge Check: Building Your First AI Project",
+    "passing_percentage": 70,
+    "questions": [
+      {
+        "id": "q10_1",
+        "question": "What is the purpose of a 'System Prompt' in an AI application?",
+        "options": [
+          "It reboots the computer operating system.",
+          "It defines the assistant's persona, operational rules, safety boundaries, and expected output formatting before the user enters their query.",
+          "It changes the color theme of the website.",
+          "It asks the user for their credit card."
+        ],
+        "correct_index": 1,
+        "explanation": "System prompts set the foundational behavior, instructions, and guardrails that govern how the model responds to any subsequent user inputs."
+      },
+      {
+        "id": "q10_2",
+        "question": "What does 'Red-Teaming' an AI project mean?",
+        "options": [
+          "Painting the servers with red paint.",
+          "Adversarially testing your AI application with tricky, malicious, or edge-case inputs to discover weaknesses and safety loopholes before real users see them.",
+          "Working only on weekend evenings with a red desk lamp.",
+          "Playing a team sport against other programmers."
+        ],
+        "correct_index": 1,
+        "explanation": "Red-teaming is ethical hacking and stress-testing: finding where your model fails, hallucinates, or breaks guardrails so you can patch it."
+      },
+      {
+        "id": "q10_3",
+        "question": "Before deciding to use an AI model in a software project, what fundamental question should you ask?",
+        "options": [
+          "Can this problem be solved more reliably, cheaply, and deterministically with simple code rules or a math formula?",
+          "How many buzzwords can I fit into the project title?",
+          "Will this make me famous overnight?",
+          "Can I avoid writing any unit tests?"
+        ],
+        "correct_index": 0,
+        "explanation": "Great architects only introduce AI when non-deterministic machine learning is truly required; simple, reliable algorithms are always preferred when rules suffice."
+      }
+    ]
+  }
+}
